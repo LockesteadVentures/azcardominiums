@@ -1,7 +1,7 @@
 # AZ Cardominiums: Website Brief
 
 ## What this is
-AZ Cardominiums is a deeded garage-condo project in Marana, Arizona (18 bays, 20 ft ceilings, 450 to 2,000 sq ft). It is aimed at car builders, restorers, collectors and weekend racers who want a real shop they own, and who are not just looking for storage. Storage buyers are welcome but are not the focus. The brand and community are built around hobbyist builders and collectors.
+AZ Cardominiums is a deeded garage-condo project in Marana, Arizona (18 bays, all 750 sq ft at 15' x 50', 20 ft ceilings). It is aimed at car builders, restorers, collectors and weekend racers who want a real shop they own, and who are not just looking for storage. Storage buyers are welcome but are not the focus. The brand and community are built around hobbyist builders and collectors.
 
 Owners: Sam Locke and his father. Sam runs Good Juju Agency (goodjujuagency.com) and will manage ads and tracking for this site.
 
@@ -42,11 +42,11 @@ Logo: /assets/images/logo-cream-transparent.png (for dark backgrounds). The orig
 ## Page structure (single page, in this order)
 1. Top stripe and header: logo left, "Now reserving, Marana AZ" and phone number right. Sticky mobile bar with Call and Request a Tour.
 2. Hero: headline "BUILT FOR THE ONES WHO BUILD.", subhead, large builder's shop photo (car on the lift), primary buttons (Request a Tour, Call). 
-3. Why a Cardominium: intro paragraph plus the three stat tiles (18 deeded bays, 20' ceilings, 450 sq ft and up).
+3. Why a Cardominium: intro paragraph plus the three stat tiles (18 deeded bays, 20' ceilings, 750 sq ft each in mustard).
 4. Built for: the five audience bullets and the closing line.
 5. Built to be built out: six feature rows with icons plus the Available Options box.
 6. Picture it: complex aerial, upscale bay, builder's shop. Use captions only if they help, since the brochure intentionally has none.
-7. Pick your bay: seven-size price table (intro prices), Mega Garages callout, intro-pricing note.
+7. Pick your bay: single bay card (750 sq ft, 15' x 50', $175,000 intro price, half bay and whole bay add-ons), Mega Garages callout, intro-pricing note.
 8. Own it, don't rent it: red banner section.
 9. Community: "Potential community events" with Cars & Coffee, Car Show, Community Cruise Nights. These are a vision only, not scheduled events. Do not word them as planned or announced.
 10. How it works: Book a shop tour, Pick your bay and floor plan, Reserve with a deposit.

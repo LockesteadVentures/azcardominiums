@@ -28,17 +28,15 @@ Then open http://localhost:8080.
 
 All copy is plain text in `site/index.html`, in page order. Each section starts with a comment (`<!-- 6. Pick your bay -->` and so on). Keep it matching CONTENT.md, and don't use em dashes.
 
-## Edit prices and bay sizes
+## Edit the price and bay size
 
-Look for the `PRICE TABLE` comment in `site/index.html`. Each row looks like this:
+Every bay is the same size, so pricing is one "bay card". Look for the `BAY CARD` comment in `site/index.html`:
 
-```html
-<tr role="row" style="--w:22.5%"><th ...>Size 1</th><td ...>450 sq ft</td><td ...>2</td><td ...>$117,000</td></tr>
-```
+- `bay-spec-num` holds the square feet (750) and the bay size (15' x 50').
+- `bay-price-num` holds the intro price ($175,000).
+- `bay-addons` holds the add-on lines (half bay +$85,000, whole bay +$166,000).
 
-- Change the text in the cells to change the size, square feet, bay count or price.
-- `--w` sets the width of the red bar: square feet divided by 2,000, as a percent (for example 1,200 / 2,000 = 60%).
-- If sizes change, update the matching options in the form's "Interested in" dropdown (search for `f-interest`). Also check the meta description and JSON-LD in the `<head>`, which mention the 450 to 2,000 sq ft range.
+If any of these change, also update the form's "Interested in" options (search for `f-interest`), the meta description and the JSON-LD in the `<head>`, and the third stat tile in "Why a Cardominium".
 
 ## Tour form (Resend)
 

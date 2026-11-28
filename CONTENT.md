@@ -23,7 +23,7 @@ Body: Most of us wrench in a rented bay, a cramped two-car garage, or a driveway
 Stat tiles:
 - 18 | DEEDED BAYS
 - 20' | CEILINGS
-- 450 | SQ FT AND UP
+- 750 | SQ FT EACH  (highlighted in mustard)
 
 ## Built for
 Heading: BUILT FOR:
@@ -60,17 +60,15 @@ Note: these are renderings. Add the small caption "Renderings are conceptual." n
 ## Pick your bay
 Kicker: THE FLOOR PLAN
 Heading: PICK YOUR BAY.
-Intro: Seven sizes, from 450 to 2,000 sq ft. Pick the one that fits your build.
-Table columns: Size | Square feet | Bays | Intro price
-| Size | Sq ft | Bays | Intro price |
-| Size 1 | 450 | 2 | $156,000 |
-| Size 2 | 750 | 7 | $222,000 |
-| Size 3 | 780 | 5 | $230,000 |
-| Size 4 | 1,200 | 1 | $328,000 |
-| Size 5 | 1,380 | 1 | $367,000 |
-| Size 6 | 1,538 | 1 | $407,000 |
-| Size 7 | 2,000 | 1 | $512,000 |
-Total bays: 18. Bar width in each row is proportional to square feet against 2,000 sq ft (22.5%, 37.5%, 39%, 60%, 69%, 76.9%, 100%).
+Intro: Every bay is the same size: 750 sq ft, 15' x 50'. Pick the one that fits your build.
+Bay card (replaces the old seven-row price table; see reference/brochure-inside.png):
+- Header bar: EVERY BAY | 18 DEEDED BAYS
+- 750 SQ FT (large, red) | 15' X 50' BAY SIZE
+- Floor plan diagram: one bay, 50 FT by 15 FT
+- Price strip: INTRO PRICE $175,000
+- Add a half bay (375 sq ft)  +$85,000
+- Add a whole bay  +$166,000
+All 18 bays are 750 sq ft. Show add-ons with a plus sign and no percentages.
 Mega Garages callout: MEGA GARAGES: Combine adjacent bays into a true mega garage: the ultimate shop, showroom or man cave.
 Pricing note: Our first reservations get introductory pricing.
 Table footnote: Introductory prices. Subject to change.
@@ -97,7 +95,7 @@ Kicker: FIND YOUR BAY
 Heading: COME SEE THE SHOP.
 Body: Schedule a private tour, walk the floor plans, and pick your bay while the best spots are still open.
 Contact rows: CALL 520-247-6644 | EMAIL AzCardominiums@gmail.com | WEB www.azcardominiums.com | VISIT 5355 W Cortaro Farms Rd, Marana, AZ 85742
-Form fields: Name (required), Phone (required), Email, Interested in (dropdown: Size 1 450 sq ft, Size 2 750 sq ft, Size 3 780 sq ft, Size 4 1,200 sq ft, Size 5 1,380 sq ft, Size 6 1,538 sq ft, Size 7 2,000 sq ft, Combining bays for a mega garage, Not sure yet), Message.
+Form fields: Name (required), Phone (required), Email, Interested in (dropdown: One bay (750 sq ft), Bay plus a half bay (add 375 sq ft), Bay plus a whole bay, Combining bays for a mega garage, Not sure yet), Message.
 Submit button: Request a Tour
 Success message: Thanks. We will call you back shortly to set up your tour.
 

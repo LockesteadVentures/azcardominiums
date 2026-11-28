@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>AZ Cardominiums | Deeded Garage Condos in Marana, AZ</title>
-  <meta name="description" content="Deeded garage condos for car builders, restorers and collectors in Marana, AZ. 18 bays, 20 foot ceilings, 450 to 2,000 sq ft. Now reserving. Call 520-247-6644.">
+  <meta name="description" content="Deeded garage condos for car builders, restorers and collectors in Marana, AZ. 18 deeded bays, 750 sq ft each, 20 foot ceilings. Now reserving. Call 520-247-6644.">
   <link rel="canonical" href="https://www.azcardominiums.com/">
   <meta name="theme-color" content="#1C1C1C">
 
@@ -36,7 +36,7 @@
   <link rel="preload" href="/fonts/barlow-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" as="image" type="image/avif" imagesrcset="/img/builders-shop-480.avif 480w, /img/builders-shop-800.avif 800w, /img/builders-shop-1360.avif 1360w" imagesizes="(min-width: 1280px) 1200px, calc(100vw - 40px)" fetchpriority="high">
 
-  <link rel="stylesheet" href="/css/styles.css?v=2">
+  <link rel="stylesheet" href="/css/styles.css?v=3">
 
   <script type="application/ld+json">
   {
@@ -44,7 +44,7 @@
     "@type": "LocalBusiness",
     "@id": "https://www.azcardominiums.com/#business",
     "name": "AZ Cardominiums",
-    "description": "Deeded garage condos for car builders, restorers and collectors in Marana, Arizona. 18 deeded bays, 20 foot ceilings, 450 to 2,000 sq ft.",
+    "description": "Deeded garage condos for car builders, restorers and collectors in Marana, Arizona. 18 deeded bays of 750 sq ft each (15 by 50 feet), 20 foot ceilings.",
     "url": "https://www.azcardominiums.com/",
     "telephone": "+1-520-247-6644",
     "email": "AzCardominiums@gmail.com",
@@ -124,7 +124,7 @@
           <ul class="stats" role="list">
             <li class="stat"><span class="stat-num">18</span><span class="stat-label">Deeded bays</span></li>
             <li class="stat"><span class="stat-num">20'</span><span class="stat-label">Ceilings</span></li>
-            <li class="stat"><span class="stat-num">450</span><span class="stat-label">Sq ft and up</span></li>
+            <li class="stat stat--hl"><span class="stat-num">750</span><span class="stat-label">Sq ft each</span></li>
           </ul>
         </div>
         <div class="built-for">
@@ -219,7 +219,7 @@
         <div class="pricing-intro">
           <p class="label label--red">The Floor Plan</p>
           <h2 id="pricing-title" class="display h2">Pick your <span class="hl-red">bay.</span></h2>
-          <p class="body-lg">Seven sizes, from 450 to 2,000 sq ft. Pick the one that fits your build.</p>
+          <p class="body-lg">Every bay is the same size: 750 sq ft, 15' x 50'. Pick the one that fits your build.</p>
           <div class="mega">
             <h3 class="mega-title">Mega Garages</h3>
             <p>Combine adjacent bays into a true mega garage: the ultimate shop, showroom or man cave.</p>
@@ -228,26 +228,40 @@
         </div>
 
         <!--
-          PRICE TABLE: edit sizes, square feet, bay counts and prices right here.
-          --w is the bar width: square feet divided by 2,000 (the largest bay).
-          Roles are set explicitly because the rows use CSS grid for the bars.
+          BAY CARD: every bay is the same size. Edit the size, price and add-ons right here.
+          If these change, also update the form's "Interested in" options, the meta description and the JSON-LD in the <head>.
         -->
         <div class="price-card">
-          <table class="price-table" role="table" aria-describedby="price-note">
-            <caption class="sr-only">Bay sizes, square footage, number of bays and introductory prices</caption>
-            <thead role="rowgroup">
-              <tr role="row"><th role="columnheader" scope="col">Size</th><th role="columnheader" scope="col">Square feet</th><th role="columnheader" scope="col">Bays</th><th role="columnheader" scope="col">Intro price</th></tr>
-            </thead>
-            <tbody role="rowgroup">
-              <tr role="row" style="--w:22.5%"><th role="rowheader" scope="row">Size 1</th><td role="cell">450 sq ft</td><td role="cell">2</td><td role="cell">$117,000</td></tr>
-              <tr role="row" style="--w:37.5%"><th role="rowheader" scope="row">Size 2</th><td role="cell">750 sq ft</td><td role="cell">7</td><td role="cell">$167,000</td></tr>
-              <tr role="row" style="--w:39%"><th role="rowheader" scope="row">Size 3</th><td role="cell">780 sq ft</td><td role="cell">5</td><td role="cell">$173,000</td></tr>
-              <tr role="row" style="--w:60%"><th role="rowheader" scope="row">Size 4</th><td role="cell">1,200 sq ft</td><td role="cell">1</td><td role="cell">$247,000</td></tr>
-              <tr role="row" style="--w:69%"><th role="rowheader" scope="row">Size 5</th><td role="cell">1,380 sq ft</td><td role="cell">1</td><td role="cell">$277,000</td></tr>
-              <tr role="row" style="--w:76.9%"><th role="rowheader" scope="row">Size 6</th><td role="cell">1,538 sq ft</td><td role="cell">1</td><td role="cell">$307,000</td></tr>
-              <tr role="row" style="--w:100%"><th role="rowheader" scope="row">Size 7</th><td role="cell">2,000 sq ft</td><td role="cell">1</td><td role="cell">$387,000</td></tr>
-            </tbody>
-          </table>
+          <article class="bay-card" aria-labelledby="bay-card-title" aria-describedby="price-note">
+            <header class="bay-card-head">
+              <h3 id="bay-card-title" class="bay-card-label">Every bay</h3>
+              <p class="bay-card-label">18 deeded bays</p>
+            </header>
+            <div class="bay-card-body">
+              <dl class="bay-specs">
+                <div class="bay-spec">
+                  <dt class="bay-spec-label">Sq ft</dt>
+                  <dd class="bay-spec-num bay-spec-num--red">750</dd>
+                </div>
+                <div class="bay-spec bay-spec--right">
+                  <dt class="bay-spec-label">Bay size</dt>
+                  <dd class="bay-spec-num">15' x 50'</dd>
+                </div>
+              </dl>
+              <svg class="bay-plan" viewBox="0 0 300 118" role="img" aria-label="Floor plan of one bay, 50 feet long by 15 feet wide">
+                <rect x="34" y="22" width="258" height="88" rx="6" class="bay-plan-frame"/>
+                <rect x="46" y="34" width="234" height="64" class="bay-plan-floor"/>
+                <path d="M46 10h92M188 10h92M46 5v10M280 5v10M20 34v64M15 34h10M15 98h10" class="bay-plan-dim"/>
+                <text x="163" y="10.5" class="bay-plan-text" text-anchor="middle" dominant-baseline="central">50 FT</text>
+                <text x="10" y="66" class="bay-plan-text" text-anchor="middle" dominant-baseline="central" transform="rotate(-90 10 66)">15 FT</text>
+              </svg>
+              <p class="bay-price"><span class="bay-price-label">Intro price</span> <span class="bay-price-num">$175,000</span></p>
+              <ul class="bay-addons" role="list">
+                <li><span class="bay-addon-label">Add a half bay (375 sq ft)</span> <span class="bay-addon-num">+$85,000</span></li>
+                <li><span class="bay-addon-label">Add a whole bay</span> <span class="bay-addon-num">+$166,000</span></li>
+              </ul>
+            </div>
+          </article>
           <p id="price-note" class="fine fine--dark">Introductory prices. Subject to change.</p>
         </div>
       </div>
@@ -335,14 +349,10 @@
               <label for="f-interest">Interested in</label>
               <div class="select">
                 <select id="f-interest" name="interested_in">
-                  <option value="">Choose a size</option>
-                  <option>Size 1 450 sq ft</option>
-                  <option>Size 2 750 sq ft</option>
-                  <option>Size 3 780 sq ft</option>
-                  <option>Size 4 1,200 sq ft</option>
-                  <option>Size 5 1,380 sq ft</option>
-                  <option>Size 6 1,538 sq ft</option>
-                  <option>Size 7 2,000 sq ft</option>
+                  <option value="">Choose one</option>
+                  <option>One bay (750 sq ft)</option>
+                  <option>Bay plus a half bay (add 375 sq ft)</option>
+                  <option>Bay plus a whole bay</option>
                   <option>Combining bays for a mega garage</option>
                   <option>Not sure yet</option>
                 </select>
@@ -401,6 +411,6 @@
     <a class="btn btn--red" href="#tour">Request a Tour</a>
   </nav>
 
-  <script src="/js/main.js?v=2" defer></script>
+  <script src="/js/main.js?v=3" defer></script>
 </body>
 </html>
