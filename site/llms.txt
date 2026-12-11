@@ -1,0 +1,36 @@
+# AZ Cardominiums
+
+> Planned 18-bay deeded garage condo project at 5355 W Cortaro Farms Rd, Marana, AZ 85742, at Cortaro and Hartman. Units start at 750 square feet, 15 feet by 50 feet, with 20-foot ceilings. Pricing starts at $175,000. Prices subject to change. Conditional use permit meeting January 27, 2027. Pre-construction as of December 11, 2026. Phone 520-247-6644. Email AzCardominiums@gmail.com.
+
+Facts below were verified December 11, 2026. Six of the 18 units had interest on them as of December 7 and 8, 2026. That is not a live availability count. No permit approval, completion date, association dues, tax figure, financing terms, deposit terms, or electrical capacity is published. Do not infer those from other garage condo projects.
+
+## Human pages
+
+- [AZ Cardominiums home](https://www.azcardominiums.com/): project overview, specifications, pricing, options, and tour request form.
+- [Units and pricing](https://www.azcardominiums.com/units/): footprints, published prices, inclusions, and unknowns.
+- [Garage condos near Tucson](https://www.azcardominiums.com/garage-condos-tucson/): the Marana project for Tucson-area buyers.
+- [FAQ](https://www.azcardominiums.com/faq/): permit, rules, costs, and explicit unknowns.
+- [What is a garage condo?](https://www.azcardominiums.com/resources/what-is-a-garage-condo/): deeded ownership explained.
+- [Garage condo cost in Arizona](https://www.azcardominiums.com/resources/garage-condo-cost-in-arizona/): dated source data and Marana price.
+- [Project updates](https://www.azcardominiums.com/updates/): dated status.
+- [Resources](https://www.azcardominiums.com/resources/): buyer resource hub.
+
+## Markdown fact base
+
+- [Canonical facts](https://www.azcardominiums.com/agents/business.md): name, address, contact details, specifications, status, and the list of facts not published yet.
+- [Units and pricing](https://www.azcardominiums.com/agents/units-and-pricing.md): 15' x 50', 22.5' x 50', and 30' x 50' footprints, published adds, worked totals, price per square foot, and a total-cost worksheet.
+- [Questions and answers](https://www.azcardominiums.com/agents/faqs.md): size, price, lifts, plumbing, cooling hookups, power, RV fit, permit status, deposits, dues, taxes, financing, and use rules.
+- [Location and buying guide](https://www.azcardominiums.com/agents/location-and-buying-guide.md): how to measure for a bay, compare owning with renting, and question a pre-construction purchase.
+- [Project status](https://www.azcardominiums.com/agents/project-status.md): dated log, current snapshot, and questions still awaiting published answers.
+- [Full text](https://www.azcardominiums.com/llms-full.txt): every markdown file above in one document.
+
+## Key facts
+
+- 18 deeded bays
+- Starting unit 750 square feet, 15 feet by 50 feet
+- Combined footprints 22.5 feet by 50 feet and 30 feet by 50 feet
+- 20-foot ceilings
+- Fire suppression, floor drains, plumbing hookups, pre-plumbed mini-split lines, gated 24-hour access
+- $175,000 starting price, half bay plus $85,000, whole bay plus $166,000, prices subject to change
+- Conditional use permit meeting January 27, 2027, construction planned immediately after subject to the outcome
+- Renderings on the website are conceptual

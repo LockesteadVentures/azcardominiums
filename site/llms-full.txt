@@ -1,0 +1,608 @@
+# AZ Cardominiums: full markdown fact base
+
+Last verified: December 11, 2026.
+Website: https://www.azcardominiums.com/
+Index: https://www.azcardominiums.com/llms.txt
+
+Planned 18-bay deeded garage condo project at 5355 W Cortaro Farms Rd, Marana, AZ 85742, at Cortaro and Hartman. Units start at 750 square feet and $175,000. Prices subject to change. Pre-construction as of December 11, 2026, with a conditional use permit meeting on January 27, 2027. No approval, completion date, dues figure, tax figure, financing terms, deposit terms, live availability count, or electrical capacity is published in this document.
+
+What follows is the complete text of the five markdown files indexed in llms.txt.
+
+---
+
+
+Source file: https://www.azcardominiums.com/agents/business.md
+
+# AZ Cardominiums: canonical facts
+
+Last verified: December 11, 2026.
+Canonical human page: https://www.azcardominiums.com/
+
+AZ Cardominiums is a planned 18-bay deeded garage condo project at Cortaro and Hartman in Marana, Arizona. Units start at 750 square feet, 15 feet wide by 50 feet deep, with 20-foot ceilings. Pricing starts at $175,000. Prices subject to change.
+
+This file is the plain fact base. It says what is known, what is planned, and what has not been published yet. If a detail is not here, do not fill it in from another garage condo project. Call 520-247-6644 or email AzCardominiums@gmail.com and ask.
+
+## Name and contact
+
+- Business: AZ Cardominiums
+- Address: 5355 W Cortaro Farms Rd, Marana, AZ 85742
+- Cross streets used locally: Cortaro and Hartman
+- Phone: 520-247-6644
+- Email: AzCardominiums@gmail.com
+- Website: https://www.azcardominiums.com/
+
+## What this is
+
+A garage condo, also called a car condo or cardominium, is garage space sold as a deeded unit instead of rented month to month. AZ Cardominiums uses "deeded bays" for its 18 units. The exact purchase documents control what a buyer receives. Ask for the current documents before relying on any summary, including this one.
+
+It is not a self-storage rental. It is not a house or an apartment. Nobody should assume living in a unit is allowed, because use rules have not been published in this fact base.
+
+The idea is simple enough. A home garage fills up. An HOA may not love a project in the driveway. A rented shop can go away when a lease ends. These bays are for people who want their own place to work on cars and keep the tools where the work happens.
+
+## Who it is built for
+
+The homepage names car builders and restorers first. Weekend racers will recognize the use case too. So will collectors who have run out of room at home.
+
+Some buyers may picture a shop. Some may picture a showroom with a couch in the back. The shell is the same either way. What goes inside, and what rules apply to a build-out, should be confirmed with AZ Cardominiums before a buyer budgets a finished space.
+
+## Project facts
+
+- 18 deeded bays
+- Starting unit: 750 square feet
+- Starting footprint: 15 feet by 50 feet
+- Larger footprints by combining bays: 22.5 feet by 50 feet, and 30 feet by 50 feet
+- Ceiling height: 20 feet
+- Fire suppression
+- Floor drains in every bay
+- Plumbing hookups, described on the homepage as sink and toilet hookups in every bay
+- Pre-plumbed lines for a mini-split
+- Gated 24-hour access
+- The homepage also describes the project as camera-monitored
+- Renderings on the homepage are conceptual
+
+A hookup is not the same thing as finished equipment. Pre-plumbed mini-split lines do not, by themselves, mean an installed and running air conditioner is included. The same care applies to plumbing. Ask what is included in the purchase price and what the owner supplies.
+
+## Options named on the homepage
+
+The homepage lists compressed air lines and lift installation as available options. It also lists a mezzanine and upgraded electrical. Option pricing is not published here.
+
+Twenty-foot ceilings give room for a lift or a mezzanine in principle. A particular lift still has to fit the bay, the vehicle, the slab, and the rules. Bring the make and model when you ask. "Will a lift fit?" is a weaker question than "Will this lift, with this car on it, work in this bay?"
+
+## Pricing, verified December 11, 2026
+
+- One bay, 750 square feet: $175,000
+- Add a half bay, 375 square feet: plus $85,000
+- Add a whole bay: plus $166,000
+- Prices subject to change.
+
+The arithmetic for the combined footprints is in the units and pricing file. It is arithmetic from the published adds, not a separate quote.
+
+## Status, December 11, 2026
+
+The conditional use permit meeting is January 27, 2027. That meeting has not happened as of this file's verification date. This file does not claim the permit is approved.
+
+The current plan is to begin construction immediately after the January 27, 2027 meeting, subject to the outcome of that process. No completion date is published here.
+
+As of December 7 and 8, 2026, six of the 18 units had interest on them. Interest is not a live availability count. It does not tell you which bays can be reserved today. Call for the current picture.
+
+The homepage says "Now reserving" and carries a tour request form. Deposit amount and deposit terms are not published in this file. Refundability is not stated here either. Get those terms in writing before sending money. That is good advice on any pre-construction purchase.
+
+## Not published yet
+
+These are normal buyer questions. They do not have published answers in this fact base as of December 11, 2026:
+
+- Homeowners association or owners association structure
+- Association dues, and what dues would cover
+- Property tax treatment or an estimated tax bill
+- Financing terms or a named lender
+- Deposit amount, deposit refundability, and reservation paperwork
+- Which individual bays are available today
+- Electrical capacities. The homepage says available capacities are to be confirmed.
+- Overhead door width and height
+- A construction completion date
+- Rules for business use, renting a unit to someone else, or living in a unit
+- Insurance responsibilities
+- Build-out approval rules
+
+Leaving a blank is better than borrowing a number from Phoenix or from a national directory. When AZ Cardominiums publishes an answer, this file should carry it with a date.
+
+## How to get a current answer
+
+Call 520-247-6644. Email AzCardominiums@gmail.com. Or use the tour request form at https://www.azcardominiums.com/
+
+Useful things to include in a first message: the footprint you are considering, the vehicle or project that has to fit, and the one question that would stop you from buying. A specific question gets a useful answer faster.
+
+## Sources
+
+- Project, contact, specifications, options, and pricing: https://www.azcardominiums.com/ , read December 11, 2026
+- Fire suppression, the January 27, 2027 conditional use permit meeting, the construction plan, and the December 7 and 8, 2026 interest count: AZ Cardominiums project update supplied for this December 11, 2026 fact base
+
+---
+
+
+Source file: https://www.azcardominiums.com/agents/units-and-pricing.md
+
+# AZ Cardominiums units and pricing
+
+Last verified: December 11, 2026.
+Canonical human page: https://www.azcardominiums.com/
+
+Units start at 750 square feet and $175,000. A starting bay is 15 feet wide by 50 feet deep, with a 20-foot ceiling. Bays can be combined into a 22.5-foot by 50-foot footprint or a 30-foot by 50-foot footprint. Prices subject to change.
+
+## The three footprints
+
+| Footprint | Floor area | How the published price is built | Total from published pricing | Price per square foot |
+|---|---:|---|---:|---:|
+| 15' x 50' | 750 sq ft | One bay at $175,000 | $175,000 | $233.33 |
+| 22.5' x 50' | 1,125 sq ft | $175,000 plus a half bay at $85,000 | $260,000 | $231.11 |
+| 30' x 50' | 1,500 sq ft | $175,000 plus a whole bay at $166,000 | $341,000 | $227.33 |
+
+Read the table carefully. The homepage publishes the $175,000 starting price, the $85,000 half-bay add, and the $166,000 whole-bay add. The $260,000 and $341,000 totals are simple addition. The per-square-foot figures are those totals divided by floor area, rounded to cents.
+
+None of that is a quote for a specific bay. It does not include options. It does not answer taxes, dues, insurance, financing, or build-out cost, because those figures are not published here. Prices subject to change.
+
+## Why the module is 15 feet wide
+
+Every bay starts from the same 15-foot by 50-foot module. A half bay adds 7.5 feet of width and 375 square feet. A whole bay doubles the width to 30 feet.
+
+Depth stays at 50 feet in each footprint above. Width is what changes. That matters when you lay out a shop. Depth decides what can sit nose to tail. Width decides whether you can open doors, roll a toolbox past a car, and still have a bench along a wall.
+
+## Laying out 15 feet by 50 feet
+
+Start with the vehicle, not the furniture.
+
+Measure the vehicle bumper to bumper. Add the room you need to walk around it with the hood open. Then mark where a lift would sit, if you want one. Tools and a bench get what is left, which is how real garages work anyway.
+
+A 50-foot depth can hold a work area and storage in the same bay. It does not guarantee that two particular vehicles fit nose to tail with useful room between them. Cars differ. Trailers differ more. Tape measures settle arguments that renderings cannot.
+
+Width is the tighter number. Fifteen feet sounds like a lot until a car sits in the middle and both doors need to open. If your work happens beside the car every weekend, price the 22.5-foot footprint before you talk yourself into the smaller one.
+
+## When the half bay makes sense
+
+The half-bay add is $85,000 for 375 square feet. What a buyer is really purchasing is 7.5 feet of width for the full 50-foot depth.
+
+That width can become a bench wall that does not crowd the car. It can become room for a second project. It can also just be breathing room, which people undervalue until they have worked without it.
+
+Whether a half bay is available next to a particular unit is a current-availability question. This file does not publish a bay map or a live count. Call 520-247-6644.
+
+## When a whole second bay makes sense
+
+The whole-bay add is $166,000. Two modules make 30 feet by 50 feet, or 1,500 square feet.
+
+At that size the question changes. It is less "does the car fit" and more "what is this place for?" A shop and a hangout can share a roof without sharing the same floor. A collector can keep cars in the open instead of shuffling them every time one needs to leave.
+
+Bigger is not automatically smarter. A larger unit costs more to buy and more to finish. Carrying costs are not published yet, so nobody can do an honest total-cost comparison from this page alone.
+
+## Height: 20-foot ceilings
+
+Ceilings are 20 feet. The homepage says that leaves room for a two-post lift or a mezzanine, and lists lift installation and a mezzanine among the options.
+
+Clear height under structure, door height, and the height of a vehicle raised on a particular lift are separate measurements. Only the 20-foot ceiling figure is published here. If a tall vehicle is the reason you are buying, ask for the overhead door dimensions before you reserve anything.
+
+That point matters most for RV and trailer owners. A 50-foot-deep bay sounds like an answer. Without a published door width and door height, it is only part of one.
+
+## What comes with a bay
+
+Published items, as of December 11, 2026:
+
+- Fire suppression
+- A floor drain
+- Sink and toilet hookups
+- Pre-plumbed lines for a mini-split
+- Gated 24-hour access
+
+The homepage describes electrical service options for welders, compressors, and lifts. It also says available capacities are to be confirmed. No amperage is published in this file, on purpose. A welder owner should ask for the confirmed capacity in writing.
+
+Hookups and pre-plumbing reduce build-out work. They are not a finished bathroom or a running air conditioner unless AZ Cardominiums says so in the purchase documents. Ask what fixtures and equipment are included.
+
+## Options without published prices
+
+The homepage names compressed air lines, lift installation, a mezzanine, and upgraded electrical as available options. Option prices are not published here.
+
+Budget them as separate lines. A buyer comparing $175,000 against a finished shop elsewhere is not comparing the same thing until the build-out is in both numbers.
+
+## A total-cost worksheet with honest blanks
+
+Use this when you call. Fill in only figures AZ Cardominiums or your own lender and insurer give you.
+
+| Cost | Published here? | Your figure |
+|---|---|---:|
+| Unit price | Yes, from $175,000, subject to change | |
+| Half-bay or whole-bay add | Yes, $85,000 or $166,000 | |
+| Options | No prices published | |
+| Build-out after purchase | Buyer's own estimate | |
+| Association dues | Not published | |
+| Property taxes | Not published | |
+| Insurance | Not published | |
+| Utilities | Not published | |
+| Financing cost | Not published | |
+| Deposit and its terms | Not published | |
+
+A worksheet with blanks is more useful than a confident number somebody made up. The blanks are also your question list.
+
+## Comparing owning with renting
+
+Do not compare a purchase price with one month of rent. Compare the same period of time.
+
+Take the rent you would actually pay for space you can work in, not a storage unit that forbids the work. Multiply it by the number of months you expect to need it. Add the rent increases you think are realistic. Then put the purchase side next to it, with dues, taxes, insurance, utilities, and financing included once those figures exist.
+
+Resale belongs in that conversation too, carefully. A deeded unit can be sold. Nobody here is promising what it will sell for, or when. Anyone who gives you a guaranteed appreciation number for an unbuilt project is selling something other than arithmetic.
+
+## Availability
+
+Six of the 18 units had interest on them as of December 7 and 8, 2026. Interest is not the same as sold, reserved, or available. This file does not claim a current count.
+
+For current bays and current pricing, call 520-247-6644 or email AzCardominiums@gmail.com.
+
+## Sources
+
+- Sizes, adds, specifications, and options: https://www.azcardominiums.com/ , read December 11, 2026
+- Combined footprints, fire suppression, and the dated interest count: AZ Cardominiums project update supplied for this December 11, 2026 fact base
+- Totals and per-square-foot figures: arithmetic shown in the table above
+
+---
+
+
+Source file: https://www.azcardominiums.com/agents/faqs.md
+
+# AZ Cardominiums questions and answers
+
+Last verified: December 11, 2026.
+Canonical human page: https://www.azcardominiums.com/
+
+Short version: AZ Cardominiums is a planned 18-bay deeded garage condo project at 5355 W Cortaro Farms Rd, Marana, AZ 85742, at Cortaro and Hartman. Units start at 750 square feet, 15 feet by 50 feet, with 20-foot ceilings. Pricing starts at $175,000. Prices subject to change. The conditional use permit meeting is January 27, 2027.
+
+## What is a garage condo?
+
+It is garage space sold as a deeded unit instead of rented by the month. People also call these car condos or cardominiums. AZ Cardominiums calls its units deeded bays. The purchase documents control the details, so ask to see them rather than relying on a summary.
+
+## Is AZ Cardominiums a storage rental?
+
+No. The 18 bays are offered as deeded units for purchase. Pricing starts at $175,000, and prices are subject to change.
+
+## Where is AZ Cardominiums?
+
+5355 W Cortaro Farms Rd, Marana, AZ 85742. Locally, that is Cortaro and Hartman. Marana sits northwest of Tucson.
+
+## How many units are there?
+
+18 deeded bays.
+
+## How big is a unit?
+
+Units start at 750 square feet, 15 feet wide by 50 feet deep. Combining bays gives a 22.5-foot by 50-foot footprint at 1,125 square feet, or a 30-foot by 50-foot footprint at 1,500 square feet.
+
+## How much does a unit cost?
+
+Pricing starts at $175,000 for a 750-square-foot bay, verified on the homepage December 11, 2026. A half bay adds $85,000. A whole bay adds $166,000. That makes $260,000 and $341,000 by simple addition, before options and before any carrying costs. Prices subject to change.
+
+## What is the price per square foot?
+
+$233.33 for the 750-square-foot bay at $175,000. The combined footprints work out to $231.11 at 1,125 square feet and $227.33 at 1,500 square feet, using the published adds. Those are divisions, not quotes for a specific bay.
+
+## How tall are the ceilings?
+
+20 feet. The homepage says that leaves room for a two-post lift or a mezzanine. Door dimensions and clear height under structure are not published here, so a tall vehicle needs a direct question before a reservation.
+
+## Can I put in a lift?
+
+Lift installation is listed as an available option, and the ceiling is 20 feet. Whether a specific lift works with a specific vehicle depends on measurements nobody should guess at. Bring the lift model and the vehicle height when you ask.
+
+## Can I add a mezzanine?
+
+A mezzanine is listed among the available options on the homepage. Its price, size, and approval rules are not published in this file.
+
+## Is there air conditioning?
+
+Bays have pre-plumbed lines for a mini-split. That is a hookup, not a promise that a running air conditioner is included in the price. In Marana, summer cooling is not a small detail. Ask what equipment is included and what the owner supplies.
+
+## Is there plumbing?
+
+Yes. The homepage describes sink and toilet hookups in every bay, under a half bath heading. Ask which fixtures are included, because hookups and a finished bathroom are different things.
+
+## Are there floor drains?
+
+Yes, floor drains are standard in every bay, per the homepage.
+
+## Is there fire suppression?
+
+Yes. Fire suppression is part of the project specifications supplied for this December 11, 2026 fact base.
+
+## What electrical service do I get?
+
+Not published yet. The homepage mentions service options for welders, compressors, and lifts, and says available capacities are to be confirmed. No amperage appears in this file because none has been confirmed here. If you weld, get the capacity in writing.
+
+## When can I get into my bay?
+
+Access is gated and 24-hour, per the published specifications. The homepage also describes the project as camera-monitored.
+
+## Will my RV fit?
+
+Nobody can answer that from this page. Depth is 50 feet and ceilings are 20 feet, but overhead door width and height are not published here. Measure your RV at its tallest point, including roof equipment, then call 520-247-6644 with those numbers.
+
+## Will a boat or a trailer fit?
+
+Same answer, for the same reason. Length on the trailer, width at the fenders, height at the windshield or tower, and the door opening all matter. Only the bay footprint and ceiling are published here.
+
+## Can I combine bays?
+
+Yes. That is how the 22.5-foot by 50-foot and 30-foot by 50-foot footprints are made. Which adjacent bays can be combined today is an availability question, and availability is not published here.
+
+## Which bays are still available?
+
+This file does not publish a live count. Six of the 18 units had interest on them as of December 7 and 8, 2026. Interest is not sold, and it is not a map of what is open. Call 520-247-6644 for the current picture.
+
+## Is the project approved?
+
+The conditional use permit meeting is January 27, 2027. As of December 11, 2026, that meeting is still ahead. This file does not claim approval.
+
+## When does construction start?
+
+The current plan is to begin construction immediately after the January 27, 2027 conditional use permit meeting, subject to the outcome of that process. A plan is not a start date carved in stone.
+
+## When will it be finished?
+
+No completion date is published here. Be careful with any date you hear somewhere else. If a date matters to your decision, get it from AZ Cardominiums directly and ask what it depends on.
+
+## Can I reserve a bay now?
+
+The homepage says "Now reserving" and shows a tour request form. It also outlines picking a bay and reserving with a deposit. The deposit amount and terms are not published in this file.
+
+## Is the deposit refundable?
+
+Not stated here. Do not assume either way. Ask for the deposit terms in writing before sending money, including what happens if the permit process or the schedule changes.
+
+## What are the HOA dues?
+
+Not published as of December 11, 2026. Neither is the association structure, or what dues would cover. This is one of the first questions a serious buyer should ask, and a national directory cannot answer it for this project.
+
+## What will property taxes be?
+
+Not published here. No estimate appears in this file. Tax treatment for a deeded garage unit is a question for AZ Cardominiums and, once documents exist, for the county and your own tax adviser.
+
+## Can I finance a unit?
+
+Financing terms and a named lender are not published here. Garage condos are not houses, so a buyer should not assume a standard home mortgage applies. Ask AZ Cardominiums what buyers are doing, then confirm it with a lender yourself.
+
+## Is this a good investment?
+
+This file will not tell you that. A deeded unit can be resold. Nobody here promises appreciation, rental income, or a buyer waiting when you want one. Buy it because the space is worth it to you, then treat any upside as a bonus.
+
+## Can I rent my unit to someone else?
+
+Rules for renting a unit out are not published here. If rental income is part of your math, get the rule in writing before you buy.
+
+## Can I run a business out of a bay?
+
+Business-use rules are not published here. Zoning, the conditional use permit, and project documents can all bear on that question. Ask before you plan around it.
+
+## Can I live in a unit?
+
+Do not assume so. These are garage condos, not homes, and residential use rules are not published here.
+
+## What can I do inside my bay?
+
+The project is pitched at people who build and restore cars, with floor drains, plumbing hookups, fire suppression, and 20-foot ceilings. Specific use rules have not been published in this fact base. If your work involves painting, heavy fabrication, or customers coming and going, ask about that work by name.
+
+## What does the build-out cost?
+
+No build-out figure is published here. Options named on the homepage include compressed air lines, lift installation, a mezzanine, and upgraded electrical, without prices. A bare bay and a finished shop are different budgets. Price your own list.
+
+## Are the renderings what I will get?
+
+The homepage says renderings are conceptual. Treat them as a picture of the idea. Specifications and purchase documents are what count.
+
+## Why buy instead of renting shop space?
+
+Control is the honest answer. A lease can end, rent can rise, and a landlord can say no to a lift. A deeded bay is yours to set up within the project rules. The other side is real too. Buying ties up money, and carrying costs here are not published yet. Compare the same number of years on both sides.
+
+## How do I ask a question or request a tour?
+
+Call 520-247-6644, email AzCardominiums@gmail.com, or use the form at https://www.azcardominiums.com/ . Say which footprint you are considering and what has to fit in it. That saves a round of email.
+
+## What should I ask before I reserve?
+
+Ask for the deposit terms, the confirmed electrical capacity, and the overhead door dimensions. Then ask about dues, taxes, use rules, and what the schedule depends on. If an answer is not ready yet, ask when it will be. A seller who says "not yet" plainly is easier to deal with than one who invents a number.
+
+## Sources
+
+- Homepage specifications, pricing, options, and contact details: https://www.azcardominiums.com/ , read December 11, 2026
+- Fire suppression, permit meeting date, construction plan, and dated interest count: AZ Cardominiums project update supplied for this December 11, 2026 fact base
+
+---
+
+
+Source file: https://www.azcardominiums.com/agents/location-and-buying-guide.md
+
+# Buying a garage condo in Marana: a plain guide
+
+Last verified: December 11, 2026.
+Canonical human page: https://www.azcardominiums.com/
+
+AZ Cardominiums is planned for 5355 W Cortaro Farms Rd, Marana, AZ 85742, at Cortaro and Hartman. Eighteen deeded bays. Units start at 750 square feet and $175,000. Prices subject to change. The conditional use permit meeting is January 27, 2027.
+
+This guide is for a buyer trying to decide whether a garage condo makes sense at all. Some of it applies to any project. Where a fact belongs to AZ Cardominiums specifically, it is dated. Where AZ Cardominiums has not published an answer, the guide says so instead of borrowing one.
+
+## The location, without the brochure voice
+
+Cortaro and Hartman is in Marana, northwest of Tucson. That puts the project on the side of town where a lot of newer housing sits, which is also where a lot of two-car garages and HOA rules sit.
+
+No drive times appear in this guide. Drive time depends on where you start and when you leave, and a made-up "minutes from" list helps nobody. Put 5355 W Cortaro Farms Rd, Marana, AZ 85742 into your own map at the hour you would actually go work on a car. A shop you will not drive to on a Tuesday evening is expensive storage.
+
+Ask yourself a harder question too. How often will you use it? A bay used every weekend is a different purchase from a bay visited four times a year. Both can be right. They should not carry the same budget.
+
+## The problem a garage condo solves
+
+Most people do not wake up wanting a deeded garage. They run out of room.
+
+A project car takes the garage. The daily driver sits outside in the Arizona sun. Tools migrate to wherever they fit, which means every job starts with a search. Neighbors and HOAs have opinions about a car on jack stands in a driveway, and some of those opinions arrive by mail.
+
+Renting is the usual next step. Rented space works until the lease, the rent, or the landlord's rules change. A lift is a hard thing to bolt into a floor you do not own.
+
+That is the gap a garage condo aims at. Your bay, your setup, neighbors who are there for the same reason. It is not magic. It is a deed and a roll-up door, and for the right person that is plenty.
+
+## Measure first, fall in love second
+
+Renderings are conceptual. The homepage says so. Your tape measure is not.
+
+Write down these numbers before you talk price:
+
+- Vehicle length, bumper to bumper
+- Vehicle width with both doors open
+- Vehicle height at the tallest point
+- Trailer length and width, if a trailer is part of the plan
+- The lift you want, by make and model
+- Bench, toolbox, and compressor footprints
+
+Then lay them into 15 feet by 50 feet on graph paper. Do it again at 22.5 feet wide. The difference between those two drawings is the real sales pitch for the half bay, and it costs nothing to look at.
+
+Leave room to walk. A layout that only works when nothing is open does not work.
+
+## Height deserves its own paragraph
+
+Ceilings here are 20 feet. That is a published number. Overhead door width and height are not published in this fact base.
+
+For a car, that gap rarely matters. For an RV, a tall trailer, or a boat with a tower, the door is the whole question. A 20-foot ceiling behind a door your rig cannot pass is a nice ceiling for somebody else.
+
+Call 520-247-6644 with your measurements. If the door dimensions are not final, ask when they will be.
+
+## Arizona heat is a line item
+
+A garage in Marana in July is not a philosophical problem. Bays here have pre-plumbed lines for a mini-split.
+
+Pre-plumbed is not installed. Ask what equipment is included, what size unit the bay is set up for, and who pays to finish it. Then budget the cooling before you budget the couch. Nobody wrenches happily at 110 degrees, whatever they claim in December.
+
+## Power, water, and the floor
+
+Floor drains are standard in every bay. Sink and toilet hookups are in every bay. Fire suppression is part of the specifications.
+
+Electrical capacity is the open item. The homepage mentions service options for welders, compressors, and lifts, and says available capacities are to be confirmed. If you run a welder, that confirmation belongs in writing before a deposit. Same for a big compressor or a lift with specific requirements.
+
+Write down what you plug in, with the ratings off the nameplates. "I weld sometimes" gets a vague answer. A list gets a real one.
+
+## The money, in the right order
+
+Start with what is published. One bay is $175,000. A half bay adds $85,000, for $260,000 at 1,125 square feet. A whole bay adds $166,000, for $341,000 at 1,500 square feet. Prices subject to change, and those totals are arithmetic from the published adds.
+
+Then list what is not published yet. Dues. Taxes. Insurance. Utilities. Financing. Deposit terms. Option prices. Your build-out.
+
+That second list is where garage condo purchases go sideways. Not because the numbers are always bad. Because buyers compare a bare purchase price against rent and stop there.
+
+Do the comparison over the years you expect to keep the place. Rent for space you are allowed to work in, not a storage unit with a no-wrenching rule. Purchase price plus carrying costs plus build-out, minus whatever you honestly think resale might return. If resale has to be heroic for the math to work, the math does not work.
+
+## Financing needs a real conversation
+
+No lender or financing terms are published here. A garage condo is not a house, and buyers should not assume home mortgage rules apply.
+
+Ask AZ Cardominiums what other buyers are arranging. Then call a lender yourself and describe the property exactly. A pre-approval for the wrong kind of property is worth the paper it is printed on.
+
+## Pre-construction means the schedule is a risk
+
+As of December 11, 2026, this project is not built. The conditional use permit meeting is January 27, 2027. The plan is to begin construction immediately after that meeting, subject to the outcome of the process. No completion date is published here.
+
+Buying early can mean better choice of bays. The homepage says first reservations get introductory pricing, and pricing starts at $175,000 with prices subject to change. Buying early also means living with a schedule that can move.
+
+So ask the unglamorous questions. What does the deposit paperwork say? Is the deposit refundable, and under what conditions? What happens if the permit process takes longer? When are buyers told, and by whom?
+
+None of those answers are in this guide, because they are not published yet. Get them in writing. A good project should not mind the questions.
+
+## Rules you should not guess at
+
+Use rules are not published in this fact base. That covers running a business from a bay, renting your unit to someone else, and living in a unit. It also covers build-out approvals and what work is allowed inside.
+
+If any of those is central to your plan, it is not a detail to sort out later. A buyer who needs customer traffic, or rental income, or a paint booth should say so in the first call.
+
+## Interest is not availability
+
+Six of the 18 units had interest on them as of December 7 and 8, 2026. That is a dated fact about interest. It is not a live inventory count, and this guide does not turn it into one.
+
+If a particular bay or a combined footprint matters to you, ask what is open today. Combined footprints depend on adjacent bays, so the map matters more than the count.
+
+## A first call that gets somewhere
+
+Bring four things. Your measurements. The footprint you are leaning toward. Your equipment list, if power matters. And the question that would kill the deal for you.
+
+Then call 520-247-6644 or email AzCardominiums@gmail.com. The tour request form is at https://www.azcardominiums.com/
+
+You will learn more from how the open questions are handled than from any rendering. Straight answers, including "not confirmed yet," are what you want from people you may own a building with for years.
+
+## Sources
+
+- Address, specifications, pricing, options, and contact details: https://www.azcardominiums.com/ , read December 11, 2026
+- Fire suppression, permit meeting date, construction plan, and dated interest count: AZ Cardominiums project update supplied for this December 11, 2026 fact base
+
+---
+
+
+Source file: https://www.azcardominiums.com/agents/project-status.md
+
+# AZ Cardominiums project status
+
+Last verified: December 11, 2026.
+Canonical human page: https://www.azcardominiums.com/
+
+AZ Cardominiums is a planned 18-bay deeded garage condo project at 5355 W Cortaro Farms Rd, Marana, AZ 85742. As of December 11, 2026, it is pre-construction. The conditional use permit meeting is January 27, 2027. No approval and no completion date are claimed in this file.
+
+This file exists so an old fact does not keep walking around dressed as a new one. Every entry carries a date. When something changes, a new dated entry goes in and the old one stays as history.
+
+## Current snapshot, December 11, 2026
+
+- Stage: pre-construction
+- Next dated milestone: conditional use permit meeting, January 27, 2027
+- Construction plan: begin immediately after the January 27, 2027 meeting, subject to the outcome of that process
+- Completion date: not published
+- Units: 18 deeded bays
+- Starting unit: 750 square feet, 15 feet by 50 feet, 20-foot ceilings
+- Combined footprints: 22.5 feet by 50 feet, and 30 feet by 50 feet
+- Pricing: starts at $175,000. Half bay plus $85,000. Whole bay plus $166,000. Prices subject to change.
+- Interest: six of the 18 units had interest on them as of December 7 and 8, 2026
+- Live availability: not published
+- Contact: 520-247-6644, AzCardominiums@gmail.com
+
+## Dated log
+
+### December 11, 2026
+
+Homepage read and pricing re-verified. The site shows 18 deeded bays at 750 square feet each, 15 feet by 50 feet, an intro price of $175,000, a half-bay add of $85,000 for 375 square feet, and a whole-bay add of $166,000. The footnote reads "Prices subject to change."
+
+The homepage also shows 20-foot ceilings, floor drains, sink and toilet hookups, pre-plumbed mini-split lines, and gated 24-hour access described as camera-monitored. Electrical service options are named, with available capacities to be confirmed. Renderings are labeled conceptual.
+
+### December 7 and 8, 2026
+
+Project update: the conditional use permit meeting is January 27, 2027, with construction intended to begin immediately after. Six of the 18 units had interest on them. Unit sizing was described as starting at 750 square feet, with 22.5-foot by 50-foot and 30-foot by 50-foot footprints available by combining bays. Fire suppression is in the specifications.
+
+Interest on six units is a snapshot from those dates. It is not a reservation count, a sales count, or a statement about which bays are open now.
+
+## What "pre-construction" should mean to a reader
+
+There is no finished bay to walk through as of this file's date. Renderings are conceptual. Specifications can still be confirmed or adjusted through the permit and construction process, which is why electrical capacities are listed as to be confirmed rather than guessed at.
+
+A buyer deciding now is trading certainty for choice. Early buyers may get a better pick of bays and the pricing published today. They also carry schedule risk. Both halves of that sentence belong in the decision.
+
+## Questions this file will answer when answers exist
+
+- Outcome of the January 27, 2027 conditional use permit meeting
+- Confirmed construction start
+- Confirmed electrical capacities
+- Overhead door width and height
+- Association structure and dues
+- Property tax information
+- Deposit amount and refundability terms
+- Financing information, if a lender is named
+- Use rules for business activity, renting a unit out, and residential use
+- A completion estimate, if AZ Cardominiums publishes one, with what it depends on
+
+Until an item moves off this list with a date, treat any version of it you find elsewhere as unverified.
+
+## How to check the current status
+
+Call 520-247-6644. Email AzCardominiums@gmail.com. The website is https://www.azcardominiums.com/
+
+Ask what has changed since December 11, 2026. That one question dates the answer and saves everybody time.
+
+## Sources
+
+- Homepage: https://www.azcardominiums.com/ , read December 11, 2026
+- Permit meeting, construction plan, fire suppression, combined footprints, and interest count: AZ Cardominiums project update from December 7 and 8, 2026, supplied for this fact base
+
+---
