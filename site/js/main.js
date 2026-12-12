@@ -131,6 +131,34 @@ const CONTACT_EMAIL = 'AzCardominiums@gmail.com';
         // Confirmed success: the endpoint accepted the lead. This line is
         // the only correct place to count a lead (the honeypot and the
         // mailto fallback return earlier and must never count).
+        try {
+          if (typeof window.gtag === 'function') {
+            const eventParams = {};
+            const safePath = (v) => typeof v === 'string' && /^\/(?!\/)[A-Za-z0-9\/_\-.~%]{0,199}$/.test(v) ? v : '';
+            const safeUtm = (v) => typeof v === 'string' && /^[A-Za-z0-9._~\-]{1,80}$/.test(v) ? v : '';
+            ['landing_page', 'form_page'].forEach((key) => {
+              const value = safePath(leadAttribution[key]);
+              if (value) eventParams[key] = value;
+            });
+            ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content'].forEach((key) => {
+              const value = safeUtm(leadAttribution[key]);
+              if (value) eventParams[key] = value;
+            });
+            try {
+              if (leadAttribution.referrer) eventParams.referrer_host = new URL(leadAttribution.referrer).host;
+            } catch (err) { /* omit an unparsable referrer */ }
+            const interests = [
+              'One bay (750 sq ft)',
+              'Bay plus a half bay (add 375 sq ft)',
+              'Bay plus a whole bay',
+              'Combining bays for a mega garage',
+              'Not sure yet',
+            ];
+            const interest = String(data.get('interested_in') || '');
+            if (interests.includes(interest)) eventParams.interest_category = interest;
+            window.gtag('event', 'generate_lead', eventParams);
+          }
+        } catch (err) { /* analytics must never break a confirmed lead */ }
         showSuccess(false);
       } catch (err) {
         status.textContent = 'Something went wrong sending your request. Please call 520-247-6644 or email ' + CONTACT_EMAIL + '.';
