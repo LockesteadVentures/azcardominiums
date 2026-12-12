@@ -19,8 +19,58 @@ const ALLOWED_ORIGINS = [
 
 const LIMITS = { name: 120, phone: 40, email: 200, interested_in: 120, message: 4000 };
 
+// Non-PII source fields set by site/js/attribution.js and site/js/main.js.
+// All optional: a submission without them behaves exactly as before.
+const ATTRIBUTION_LIMITS = {
+  landing_page: 200,
+  form_page: 200,
+  referrer: 300,
+  utm_source: 120,
+  utm_medium: 120,
+  utm_campaign: 120,
+  utm_term: 120,
+  utm_content: 120,
+};
+const ATTRIBUTION_LABELS = {
+  landing_page: 'Landing page',
+  form_page: 'Form page',
+  referrer: 'Referrer',
+  utm_source: 'UTM source',
+  utm_medium: 'UTM medium',
+  utm_campaign: 'UTM campaign',
+  utm_term: 'UTM term',
+  utm_content: 'UTM content',
+};
+
 function clean(value, max) {
   return String(value == null ? '' : value).replace(/\r/g, '').trim().slice(0, max);
+}
+
+// Attribution is attacker-controlled like every other field. Strip control
+// characters (newlines included, so nothing can forge extra email lines),
+// keep paths as same-site paths, and rebuild the referrer from its origin
+// and path so query strings and non-http schemes never reach the inbox.
+function cleanAttribution(body) {
+  const out = {};
+  for (const key of Object.keys(ATTRIBUTION_LIMITS)) {
+    let value = String(body[key] == null ? '' : body[key])
+      .replace(/[\u0000-\u001f\u007f]/g, '')
+      .trim()
+      .slice(0, ATTRIBUTION_LIMITS[key]);
+    if (key === 'landing_page' || key === 'form_page') {
+      value = value.split(/[?#]/)[0];
+      if (!/^\/[^\s]*$/.test(value) || value.startsWith('//')) value = '';
+    } else if (key === 'referrer' && value) {
+      try {
+        const u = new URL(value);
+        value = u.protocol === 'http:' || u.protocol === 'https:' ? (u.origin + u.pathname).slice(0, 300) : '';
+      } catch (err) {
+        value = '';
+      }
+    }
+    if (value) out[key] = value;
+  }
+  return out;
 }
 
 function escapeHtml(s) {
@@ -70,6 +120,7 @@ module.exports = async function handler(req, res) {
 
   const lead = {};
   for (const key of Object.keys(LIMITS)) lead[key] = clean(body[key], LIMITS[key]);
+  const attribution = cleanAttribution(body);
 
   const errors = [];
   if (!lead.name) errors.push('name');
@@ -99,10 +150,14 @@ module.exports = async function handler(req, res) {
     ['Email', lead.email || '(not given)'],
     ['Interested in', lead.interested_in || '(not chosen)'],
   ];
+  const sourceRows = Object.keys(ATTRIBUTION_LABELS)
+    .filter((key) => attribution[key])
+    .map((key) => [ATTRIBUTION_LABELS[key], attribution[key]]);
   const text =
     'New tour request from azcardominiums.com\n\n' +
     rows.map(([k, v]) => `${k}: ${v}`).join('\n') +
-    '\n\nMessage:\n' + (lead.message || '(none)') + '\n';
+    '\n\nMessage:\n' + (lead.message || '(none)') + '\n' +
+    (sourceRows.length ? '\nSource:\n' + sourceRows.map(([k, v]) => `${k}: ${v}`).join('\n') + '\n' : '');
 
   const phoneHref = 'tel:' + lead.phone.replace(/[^\d+]/g, '');
   const html =
@@ -118,6 +173,12 @@ module.exports = async function handler(req, res) {
     '</table>' +
     '<p style="margin:16px 0 4px;color:#4A4540;font-weight:bold">Message</p>' +
     `<p style="margin:0;white-space:pre-wrap">${escapeHtml(lead.message || '(none)')}</p>` +
+    (sourceRows.length
+      ? '<p style="margin:16px 0 4px;color:#4A4540;font-weight:bold">Source</p>' +
+        '<table cellpadding="6" style="border-collapse:collapse">' +
+        sourceRows.map(([k, v]) => `<tr><td style="color:#4A4540;font-weight:bold;vertical-align:top">${k}</td><td>${escapeHtml(v)}</td></tr>`).join('') +
+        '</table>'
+      : '') +
     '<p style="margin:24px 0 0;color:#777;font-size:12px">Sent from the tour form on azcardominiums.com</p>' +
     '</div>';
 

@@ -72,6 +72,8 @@ const CONTACT_EMAIL = 'AzCardominiums@gmail.com';
         'Phone: ' + data.get('phone'),
         'Email: ' + (data.get('email') || ''),
         'Interested in: ' + (data.get('interested_in') || ''),
+        'Landing page: ' + (data.get('landing_page') || ''),
+        'Form page: ' + (data.get('form_page') || ''),
         '',
         String(data.get('message') || ''),
       ];
@@ -99,6 +101,17 @@ const CONTACT_EMAIL = 'AzCardominiums@gmail.com';
       }
       data.delete('company');
 
+      // First-touch source captured by js/attribution.js (landing page,
+      // external referrer without its query string, UTM parameters), plus
+      // the page this form sits on. Non-PII only. Kept in one object so a
+      // later measurement step can read the same values at the success
+      // point below without touching the lead fields.
+      const leadAttribution = window.AZCAttribution ? window.AZCAttribution.get() : {};
+      leadAttribution.form_page = window.location.pathname;
+      Object.keys(leadAttribution).forEach((key) => {
+        if (leadAttribution[key]) data.set(key, leadAttribution[key]);
+      });
+
       if (!FORM_ENDPOINT) {
         window.location.href = buildMailto(data);
         showSuccess(true);
@@ -115,6 +128,9 @@ const CONTACT_EMAIL = 'AzCardominiums@gmail.com';
           headers: { Accept: 'application/json' },
         });
         if (!res.ok) throw new Error('HTTP ' + res.status);
+        // Confirmed success: the endpoint accepted the lead. This line is
+        // the only correct place to count a lead (the honeypot and the
+        // mailto fallback return earlier and must never count).
         showSuccess(false);
       } catch (err) {
         status.textContent = 'Something went wrong sending your request. Please call 520-247-6644 or email ' + CONTACT_EMAIL + '.';

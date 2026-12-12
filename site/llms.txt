@@ -12,6 +12,7 @@ Facts below were verified December 11, 2026. Six of the 18 units had interest on
 - [FAQ](https://www.azcardominiums.com/faq/): permit, rules, costs, and explicit unknowns.
 - [What is a garage condo?](https://www.azcardominiums.com/resources/what-is-a-garage-condo/): deeded ownership explained.
 - [Garage condo cost in Arizona](https://www.azcardominiums.com/resources/garage-condo-cost-in-arizona/): dated source data and Marana price.
+- [Buyer due-diligence checklist](https://www.azcardominiums.com/resources/buyer-due-diligence-checklist/): printable worksheet with measurements, documents to get in writing, and unknown costs left blank.
 - [Project updates](https://www.azcardominiums.com/updates/): dated status.
 - [Resources](https://www.azcardominiums.com/resources/): buyer resource hub.
 
@@ -22,6 +23,7 @@ Facts below were verified December 11, 2026. Six of the 18 units had interest on
 - [Questions and answers](https://www.azcardominiums.com/agents/faqs.md): size, price, lifts, plumbing, cooling hookups, power, RV fit, permit status, deposits, dues, taxes, financing, and use rules.
 - [Location and buying guide](https://www.azcardominiums.com/agents/location-and-buying-guide.md): how to measure for a bay, compare owning with renting, and question a pre-construction purchase.
 - [Project status](https://www.azcardominiums.com/agents/project-status.md): dated log, current snapshot, and questions still awaiting published answers.
+- [Buyer due-diligence checklist](https://www.azcardominiums.com/agents/buyer-due-diligence-checklist.md): published facts, document list, cost blanks, rules questions, and stop conditions.
 - [Full text](https://www.azcardominiums.com/llms-full.txt): every markdown file above in one document.
 
 ## Key facts
