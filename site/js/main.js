@@ -11,6 +11,9 @@ const FORM_ENDPOINT = '/api/tour';
 
 const CONTACT_EMAIL = 'AzCardominiums@gmail.com';
 
+/* Confirmed leads land on the Facebook page, where the updates live. */
+const FACEBOOK_URL = 'https://www.facebook.com/AZCardominiums';
+
 (function () {
   'use strict';
 
@@ -156,10 +159,14 @@ const CONTACT_EMAIL = 'AzCardominiums@gmail.com';
             ];
             const interest = String(data.get('interested_in') || '');
             if (interests.includes(interest)) eventParams.interest_category = interest;
+            eventParams.transport_type = 'beacon';
             window.gtag('event', 'generate_lead', eventParams);
           }
         } catch (err) { /* analytics must never break a confirmed lead */ }
+        const successText = success.querySelector('.success-text');
+        if (successText) successText.textContent = 'Thanks. Taking you to our Facebook page.';
         showSuccess(false);
+        window.setTimeout(() => { window.location.href = FACEBOOK_URL; }, 1000);
       } catch (err) {
         status.textContent = 'Something went wrong sending your request. Please call 520-247-6644 or email ' + CONTACT_EMAIL + '.';
         submitBtn.disabled = false;
