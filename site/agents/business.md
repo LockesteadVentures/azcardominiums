@@ -15,6 +15,7 @@ This file is the plain fact base. It says what is known, what is planned, and wh
 - Phone: 520-247-6644
 - Email: AzCardominiums@gmail.com
 - Website: https://www.azcardominiums.com/
+- Facebook page: https://www.facebook.com/AZCardominiums (link supplied December 13, 2026; the project facts in this file were verified December 11, 2026)
 
 ## What this is
 
