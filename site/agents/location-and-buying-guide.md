@@ -106,7 +106,7 @@ If a particular bay or a combined footprint matters to you, ask what is open tod
 
 Bring four things. Your measurements. The footprint you are leaning toward. Your equipment list, if power matters. And the question that would kill the deal for you.
 
-Then call 520-247-6644 or email AzCardominiums@gmail.com. The tour request form is at https://www.azcardominiums.com/
+Then call 520-247-6644 or email AzCardominiums@gmail.com. The tour request form is at https://www.azcardominiums.com/#tour
 
 You will learn more from how the open questions are handled than from any rendering. Straight answers, including "not confirmed yet," are what you want from people you may own a building with for years.
 

@@ -1,7 +1,7 @@
 # AZ Cardominiums questions and answers
 
 Last verified: December 11, 2026.
-Canonical human page: https://www.azcardominiums.com/
+Canonical human page: https://www.azcardominiums.com/faq/
 
 Short version: AZ Cardominiums is a planned 18-bay deeded garage condo project at 5355 W Cortaro Farms Rd, Marana, AZ 85742, at Cortaro and Hartman. Units start at 750 square feet, 15 feet by 50 feet, with 20-foot ceilings. Pricing starts at $175,000. Prices subject to change. The conditional use permit meeting is January 27, 2027.
 
@@ -151,7 +151,7 @@ Control is the honest answer. A lease can end, rent can rise, and a landlord can
 
 ## How do I ask a question or request a tour?
 
-Call 520-247-6644, email AzCardominiums@gmail.com, or use the form at https://www.azcardominiums.com/ . Say which footprint you are considering and what has to fit in it. That saves a round of email.
+Call 520-247-6644, email AzCardominiums@gmail.com, or use the form at https://www.azcardominiums.com/#tour . Say which footprint you are considering and what has to fit in it. That saves a round of email.
 
 ## What should I ask before I reserve?
 

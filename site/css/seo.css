@@ -46,13 +46,19 @@
 .updated{font-size:.92rem;color:var(--ink-soft)}
 .footer-links{display:flex;gap:8px 20px;flex-wrap:wrap;margin-top:16px}
 .footer-links a{color:var(--cream-soft)}
+.fact-card,.answer-box{--focus:var(--mustard)}
+.cta-band{--focus:var(--cream)}
 
 .prose ul.checklist{list-style:none;padding-left:0}
 .checklist li{border-top:1.5px solid var(--charcoal);padding:10px 0}
 .checklist label{display:flex;gap:12px;align-items:flex-start;cursor:pointer}
 .checklist input[type="checkbox"]{width:22px;height:22px;flex:0 0 auto;margin-top:2px;accent-color:var(--red)}
 @media print{
- .site-header,.site-nav,.mobile-bar,.cta-band,.fact-card,.print-btn,.skip-link,.stripe,.checker{display:none!important}
+ .site-header,.site-nav,.mobile-bar,.cta-band,.fact-card,.print-btn,.skip-link,.stripe,.checker,.site-footer,.crumbs{display:none!important}
+ body{padding-bottom:0;background:#fff;color:#000}
+ .page-hero,.section--dark,.section--paper,.section--cream,.answer-box,.prose table,.prose th{background:#fff;color:#000}
+ .page-hero .lede,.label--mustard,.answer-box strong,.updated{color:#000}
+ .table-scroll{overflow:visible}
  .page-hero,.article{padding:16px 0}
  .page-hero h1{font-size:2.6rem}
  .article-grid{display:block}

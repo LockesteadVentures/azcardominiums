@@ -1,7 +1,7 @@
 # AZ Cardominiums project status
 
 Last verified: December 11, 2026.
-Canonical human page: https://www.azcardominiums.com/
+Canonical human page: https://www.azcardominiums.com/updates/
 
 AZ Cardominiums is a planned 18-bay deeded garage condo project at 5355 W Cortaro Farms Rd, Marana, AZ 85742. As of December 11, 2026, it is pre-construction. The conditional use permit meeting is January 27, 2027. No approval and no completion date are claimed in this file.
 

@@ -1,7 +1,7 @@
 # AZ Cardominiums units and pricing
 
 Last verified: December 11, 2026.
-Canonical human page: https://www.azcardominiums.com/
+Canonical human page: https://www.azcardominiums.com/units/
 
 Units start at 750 square feet and $175,000. A starting bay is 15 feet wide by 50 feet deep, with a 20-foot ceiling. Bays can be combined into a 22.5-foot by 50-foot footprint or a 30-foot by 50-foot footprint. Prices subject to change.
 

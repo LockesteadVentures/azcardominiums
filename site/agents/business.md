@@ -94,7 +94,7 @@ Leaving a blank is better than borrowing a number from Phoenix or from a nationa
 
 ## How to get a current answer
 
-Call 520-247-6644. Email AzCardominiums@gmail.com. Or use the tour request form at https://www.azcardominiums.com/
+Call 520-247-6644. Email AzCardominiums@gmail.com. Or use the tour request form at https://www.azcardominiums.com/#tour
 
 Useful things to include in a first message: the footprint you are considering, the vehicle or project that has to fit, and the one question that would stop you from buying. A specific question gets a useful answer faster.
 
