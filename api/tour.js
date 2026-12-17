@@ -17,7 +17,11 @@ const ALLOWED_ORIGINS = [
   'https://azcardominiums.vercel.app',
 ];
 
-const LIMITS = { name: 120, phone: 40, email: 200, interested_in: 120, message: 4000 };
+const LIMITS = { name: 120, phone: 40, email: 200, interested_in: 120, how_heard: 80, message: 4000 };
+
+// How-heard is a fixed-choice field on the form. Anything outside this list
+// is dropped, so the inbox only ever sees one of the published options.
+const HOW_HEARD_OPTIONS = ['Facebook', 'Friend or family', 'Google search', 'Drove by the site', 'Other'];
 
 // Non-PII source fields set by site/js/attribution.js and site/js/main.js.
 // All optional: a submission without them behaves exactly as before.
@@ -120,6 +124,7 @@ module.exports = async function handler(req, res) {
 
   const lead = {};
   for (const key of Object.keys(LIMITS)) lead[key] = clean(body[key], LIMITS[key]);
+  if (!HOW_HEARD_OPTIONS.includes(lead.how_heard)) lead.how_heard = '';
   const attribution = cleanAttribution(body);
 
   const errors = [];
@@ -149,6 +154,7 @@ module.exports = async function handler(req, res) {
     ['Phone', lead.phone],
     ['Email', lead.email || '(not given)'],
     ['Interested in', lead.interested_in || '(not chosen)'],
+    ['How heard', lead.how_heard || '(not chosen)'],
   ];
   const sourceRows = Object.keys(ATTRIBUTION_LABELS)
     .filter((key) => attribution[key])

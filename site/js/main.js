@@ -75,6 +75,7 @@ const FACEBOOK_URL = 'https://www.facebook.com/AZCardominiums';
         'Phone: ' + data.get('phone'),
         'Email: ' + (data.get('email') || ''),
         'Interested in: ' + (data.get('interested_in') || ''),
+        'How heard: ' + (data.get('how_heard') || ''),
         'Landing page: ' + (data.get('landing_page') || ''),
         'Form page: ' + (data.get('form_page') || ''),
         '',
