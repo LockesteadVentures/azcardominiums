@@ -19,6 +19,7 @@ Facts below were verified December 11, 2026. Six of the 18 units had interest on
 ## Markdown fact base
 
 - [Canonical facts](https://www.azcardominiums.com/agents/business.md): name, address, contact details, specifications, status, and the list of facts not published yet.
+- [Canonical entity packet](https://www.azcardominiums.com/agents/entity-packet.md): the exact name, address, contact, product, sizes, pricing, and status fields for directory and listing profiles, plus the facts to leave blank.
 - [Units and pricing](https://www.azcardominiums.com/agents/units-and-pricing.md): 15' x 50', 22.5' x 50', and 30' x 50' footprints, published adds, worked totals, price per square foot, and a total-cost worksheet.
 - [Questions and answers](https://www.azcardominiums.com/agents/faqs.md): size, price, lifts, plumbing, cooling hookups, power, RV fit, permit status, deposits, dues, taxes, financing, and use rules.
 - [Location and buying guide](https://www.azcardominiums.com/agents/location-and-buying-guide.md): how to measure for a bay, compare owning with renting, and question a pre-construction purchase.
