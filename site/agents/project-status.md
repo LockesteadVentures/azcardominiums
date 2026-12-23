@@ -23,6 +23,10 @@ This file exists so an old fact does not keep walking around dressed as a new on
 
 ## Dated log
 
+### December 23, 2026
+
+Status page reorganized into a dated timeline. No project fact changed since the December 11, 2026 verification. Permit outcome still pending the January 27, 2027 meeting.
+
 ### December 11, 2026
 
 Homepage read and pricing re-verified. The site shows 18 deeded bays at 750 square feet each, 15 feet by 50 feet, an intro price of $175,000, a half-bay add of $85,000 for 375 square feet, and a whole-bay add of $166,000. The footnote reads "Prices subject to change."

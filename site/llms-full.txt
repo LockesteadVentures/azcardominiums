@@ -1,6 +1,6 @@
 # AZ Cardominiums: full markdown fact base
 
-Assembled: December 19, 2026. Sections carry their own verified dates.
+Assembled: December 23, 2026. Sections carry their own verified dates.
 Website: https://www.azcardominiums.com/
 Index: https://www.azcardominiums.com/llms.txt
 
@@ -561,6 +561,10 @@ This file exists so an old fact does not keep walking around dressed as a new on
 - Contact: 520-247-6644, AzCardominiums@gmail.com
 
 ## Dated log
+
+### December 23, 2026
+
+Status page reorganized into a dated timeline. No project fact changed since the December 11, 2026 verification. Permit outcome still pending the January 27, 2027 meeting.
 
 ### December 11, 2026
 
