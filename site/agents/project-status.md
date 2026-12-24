@@ -23,6 +23,10 @@ This file exists so an old fact does not keep walking around dressed as a new on
 
 ## Dated log
 
+### December 24, 2026
+
+Arizona cost source data re-checked and the cost page updated to the new dated figures. No project fact changed since the December 11, 2026 verification. Permit outcome still pending the January 27, 2027 meeting.
+
 ### December 23, 2026
 
 Status page reorganized into a dated timeline. No project fact changed since the December 11, 2026 verification. Permit outcome still pending the January 27, 2027 meeting.
