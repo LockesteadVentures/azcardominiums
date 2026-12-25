@@ -44,24 +44,54 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "LocalBusiness",
-    "@id": "https://www.azcardominiums.com/#business",
-    "name": "AZ Cardominiums",
-    "description": "Deeded garage condos for car builders, restorers and collectors in Marana, Arizona. 18 deeded bays of 750 sq ft each (15 by 50 feet), 20 foot ceilings.",
-    "url": "https://www.azcardominiums.com/",
-    "sameAs": ["https://www.facebook.com/AZCardominiums"],
-    "telephone": "+1-520-247-6644",
-    "email": "AzCardominiums@gmail.com",
-    "image": "https://www.azcardominiums.com/img/og-builders-shop.jpg",
-    "logo": "https://www.azcardominiums.com/img/logo-640.png",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "5355 W Cortaro Farms Rd",
-      "addressLocality": "Marana",
-      "addressRegion": "AZ",
-      "postalCode": "85742",
-      "addressCountry": "US"
-    }
+    "@graph": [
+      {
+        "@context": "https://schema.org",
+        "@type": "LocalBusiness",
+        "@id": "https://www.azcardominiums.com/#business",
+        "name": "AZ Cardominiums",
+        "description": "Deeded garage condos for car builders, restorers and collectors in Marana, Arizona. 18 deeded bays of 750 sq ft each (15 by 50 feet), 20 foot ceilings.",
+        "url": "https://www.azcardominiums.com/",
+        "sameAs": [
+          "https://www.facebook.com/AZCardominiums"
+        ],
+        "telephone": "+1-520-247-6644",
+        "email": "AzCardominiums@gmail.com",
+        "image": "https://www.azcardominiums.com/img/og-builders-shop.jpg",
+        "logo": "https://www.azcardominiums.com/img/logo-640.png",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "5355 W Cortaro Farms Rd",
+          "addressLocality": "Marana",
+          "addressRegion": "AZ",
+          "postalCode": "85742",
+          "addressCountry": "US"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://www.azcardominiums.com/#website",
+        "name": "AZ Cardominiums",
+        "url": "https://www.azcardominiums.com/",
+        "publisher": {
+          "@id": "https://www.azcardominiums.com/#business"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://www.azcardominiums.com/#webpage",
+        "url": "https://www.azcardominiums.com/",
+        "name": "AZ Cardominiums | Deeded Garage Condos in Marana, AZ",
+        "description": "Deeded garage condos for car builders, restorers and collectors in Marana, Arizona. 18 deeded bays of 750 sq ft each (15 by 50 feet), 20 foot ceilings.",
+        "dateModified": "2026-12-17",
+        "isPartOf": {
+          "@id": "https://www.azcardominiums.com/#website"
+        },
+        "about": {
+          "@id": "https://www.azcardominiums.com/#business"
+        }
+      }
+    ]
   }
   </script>
 </head>
