@@ -164,6 +164,14 @@ const FACEBOOK_URL = 'https://www.facebook.com/AZCardominiums';
             window.gtag('event', 'generate_lead', eventParams);
           }
         } catch (err) { /* analytics must never break a confirmed lead */ }
+        // Meta pixel Lead: same confirmed-success point as generate_lead
+        // above, and the only other place a lead may be counted. No
+        // parameters at all, so no lead field can ever leak into it.
+        // Guarded exactly like the GA call: a blocked or missing fbq
+        // must never break the success message or the redirect below.
+        try {
+          if (typeof window.fbq === 'function') window.fbq('track', 'Lead');
+        } catch (err) { /* analytics must never break a confirmed lead */ }
         const successText = success.querySelector('.success-text');
         if (successText) successText.textContent = 'Thanks. Taking you to our Facebook page.';
         showSuccess(false);
@@ -175,6 +183,22 @@ const FACEBOOK_URL = 'https://www.facebook.com/AZCardominiums';
       }
     });
   }
+
+  /* ---------- Phone clicks: Meta pixel Contact event ---------- */
+  // Delegated, so every tel: link counts (header, mobile bar, page
+  // buttons). No parameters: the number itself is never sent. No
+  // preventDefault and no delay, so the call action proceeds exactly
+  // as it would without this listener, and a blocked or missing fbq
+  // changes nothing.
+  document.addEventListener('click', (e) => {
+    const link = e.target && typeof e.target.closest === 'function'
+      ? e.target.closest('a[href^="tel:"]')
+      : null;
+    if (!link) return;
+    try {
+      if (typeof window.fbq === 'function') window.fbq('track', 'Contact');
+    } catch (err) { /* tracking must never interfere with a call */ }
+  });
 
   /* ---------- Mobile bar: hide while the form is on screen ---------- */
   const bar = document.querySelector('.mobile-bar');
