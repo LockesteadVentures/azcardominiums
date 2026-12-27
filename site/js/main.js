@@ -164,13 +164,48 @@ const FACEBOOK_URL = 'https://www.facebook.com/AZCardominiums';
             window.gtag('event', 'generate_lead', eventParams);
           }
         } catch (err) { /* analytics must never break a confirmed lead */ }
-        // Meta pixel Lead: same confirmed-success point as generate_lead
-        // above, and the only other place a lead may be counted. No
-        // parameters at all, so no lead field can ever leak into it.
+        // Meta pixel Lead with manual advanced matching (directed by
+        // Sam, Dec 27, 2026): same confirmed-success point as
+        // generate_lead above, and the only other place a lead may be
+        // counted. Before the Lead fires, the submitter's own form
+        // values are passed to fbq as user data through a second init
+        // call, Meta's documented manual advanced matching pattern; the
+        // pixel hashes the values in the browser before transmission.
+        // The values are read from the form data already in hand, are
+        // used only inside this block, and are never logged, stored, or
+        // sent to GA (generate_lead above keeps its non-PII parameters
+        // exactly). Values are normalized to Meta's rules: email and
+        // names trimmed and lowercased, phone digits only with the US
+        // country code added to a 10-digit number, and the single name
+        // field split on its first space for first/last. A field is
+        // included only when the submitted value is non-empty.
         // Guarded exactly like the GA call: a blocked or missing fbq
         // must never break the success message or the redirect below.
         try {
-          if (typeof window.fbq === 'function') window.fbq('track', 'Lead');
+          if (typeof window.fbq === 'function') {
+            const userData = {};
+            const email = String(data.get('email') || '').trim().toLowerCase();
+            if (email) userData.em = email;
+            const phoneDigits = String(data.get('phone') || '').replace(/\D/g, '');
+            if (phoneDigits) {
+              userData.ph = phoneDigits.length === 10 ? '1' + phoneDigits : phoneDigits;
+            }
+            const fullName = String(data.get('name') || '').trim().toLowerCase();
+            if (fullName) {
+              const splitAt = fullName.indexOf(' ');
+              if (splitAt === -1) {
+                userData.fn = fullName;
+              } else {
+                userData.fn = fullName.slice(0, splitAt);
+                const lastName = fullName.slice(splitAt + 1).trim();
+                if (lastName) userData.ln = lastName;
+              }
+            }
+            if (Object.keys(userData).length > 0) {
+              window.fbq('init', '1189784247076365', userData);
+            }
+            window.fbq('track', 'Lead');
+          }
         } catch (err) { /* analytics must never break a confirmed lead */ }
         const successText = success.querySelector('.success-text');
         if (successText) successText.textContent = 'Thanks. Taking you to our Facebook page.';
