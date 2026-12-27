@@ -16,6 +16,7 @@ Facts below were verified December 11, 2026. Six of the 18 units had interest on
 - [Buyer fact sheet](https://www.azcardominiums.com/resources/buyer-fact-sheet/): one-page printable summary of published facts, unpublished terms, and contact details.
 - [Project updates](https://www.azcardominiums.com/updates/): dated status.
 - [Resources](https://www.azcardominiums.com/resources/): buyer resource hub.
+- [Privacy policy](https://www.azcardominiums.com/privacy/): what the site collects, how analytics and advertising measurement work, and how to reach us about your information.
 
 ## Markdown fact base
 
