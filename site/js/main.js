@@ -31,8 +31,8 @@ const FACEBOOK_URL = 'https://www.facebook.com/AZCardominiums';
 
     const checks = {
       name: (v) => v.trim().length > 0,
-      phone: (v) => v.replace(/\D/g, '').length >= 10,
-      email: (v) => v.trim() === '' || /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v.trim()),
+      phone: (v) => v.trim() === '' || v.replace(/\D/g, '').length >= 10,
+      email: (v) => /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v.trim()),
     };
 
     function setError(key, show) {

@@ -129,8 +129,8 @@ module.exports = async function handler(req, res) {
 
   const errors = [];
   if (!lead.name) errors.push('name');
-  if (lead.phone.replace(/\D/g, '').length < 10) errors.push('phone');
-  if (lead.email && !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(lead.email)) errors.push('email');
+  if (lead.phone && lead.phone.replace(/\D/g, '').length < 10) errors.push('phone');
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(lead.email)) errors.push('email');
   if (errors.length) {
     return res.status(422).json({ ok: false, error: 'Invalid fields', fields: errors });
   }
@@ -151,8 +151,8 @@ module.exports = async function handler(req, res) {
 
   const rows = [
     ['Name', lead.name],
-    ['Phone', lead.phone],
-    ['Email', lead.email || '(not given)'],
+    ['Phone', lead.phone || '(not given)'],
+    ['Email', lead.email],
     ['Interested in', lead.interested_in || '(not chosen)'],
     ['How heard', lead.how_heard || '(not chosen)'],
   ];
@@ -172,7 +172,7 @@ module.exports = async function handler(req, res) {
     '<table cellpadding="6" style="border-collapse:collapse">' +
     rows.map(([k, v]) => {
       let val = escapeHtml(v);
-      if (k === 'Phone') val = `<a href="${escapeHtml(phoneHref)}">${val}</a>`;
+      if (k === 'Phone' && lead.phone) val = `<a href="${escapeHtml(phoneHref)}">${val}</a>`;
       if (k === 'Email' && lead.email) val = `<a href="mailto:${escapeHtml(lead.email)}">${val}</a>`;
       return `<tr><td style="color:#4A4540;font-weight:bold;vertical-align:top">${k}</td><td>${val}</td></tr>`;
     }).join('') +
