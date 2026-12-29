@@ -1,47 +1,80 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://www.azcardominiums.com/</loc>
     <lastmod>2026-12-28</lastmod>
+    <image:image>
+      <image:loc>https://www.azcardominiums.com/img/og-builders-shop.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.azcardominiums.com/units/</loc>
     <lastmod>2026-12-28</lastmod>
+    <image:image>
+      <image:loc>https://www.azcardominiums.com/img/og-units-bay.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.azcardominiums.com/garage-condos-tucson/</loc>
     <lastmod>2026-12-28</lastmod>
+    <image:image>
+      <image:loc>https://www.azcardominiums.com/img/og-complex-aerial.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.azcardominiums.com/faq/</loc>
     <lastmod>2026-12-28</lastmod>
+    <image:image>
+      <image:loc>https://www.azcardominiums.com/img/og-faq-bay-talk.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.azcardominiums.com/resources/</loc>
     <lastmod>2026-12-28</lastmod>
+    <image:image>
+      <image:loc>https://www.azcardominiums.com/img/og-resources-plans-table.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.azcardominiums.com/resources/what-is-a-garage-condo/</loc>
     <lastmod>2026-12-28</lastmod>
+    <image:image>
+      <image:loc>https://www.azcardominiums.com/img/og-whatis-fitted-bay.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.azcardominiums.com/resources/garage-condo-cost-in-arizona/</loc>
     <lastmod>2026-12-28</lastmod>
+    <image:image>
+      <image:loc>https://www.azcardominiums.com/img/og-cost-tape-measure.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.azcardominiums.com/updates/</loc>
     <lastmod>2026-12-28</lastmod>
+    <image:image>
+      <image:loc>https://www.azcardominiums.com/img/og-updates-aerial.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.azcardominiums.com/resources/buyer-due-diligence-checklist/</loc>
     <lastmod>2026-12-28</lastmod>
+    <image:image>
+      <image:loc>https://www.azcardominiums.com/img/og-checklist-clipboard.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.azcardominiums.com/resources/buyer-fact-sheet/</loc>
     <lastmod>2026-12-28</lastmod>
+    <image:image>
+      <image:loc>https://www.azcardominiums.com/img/og-fact-sheet-table.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.azcardominiums.com/privacy/</loc>
     <lastmod>2026-12-28</lastmod>
+    <image:image>
+      <image:loc>https://www.azcardominiums.com/img/og-privacy-key.jpg</image:loc>
+    </image:image>
   </url>
 </urlset>
