@@ -23,6 +23,10 @@ This file exists so an old fact does not keep walking around dressed as a new on
 
 ## Dated log
 
+### December 31, 2026
+
+Arizona cost source data re-checked again and the cost page updated to the new dated figures (Storage Condo King data as of December 31, 2026; OnlyGarageCondos figures reported through November 2026, unchanged). No project fact changed since the December 11, 2026 verification. Permit outcome still pending the January 27, 2027 meeting.
+
 ### December 30, 2026
 
 Arizona cost source data re-checked again and the cost page updated to the new dated figures (Storage Condo King data as of December 29, 2026; OnlyGarageCondos figures reported through November 2026). No project fact changed since the December 11, 2026 verification. Permit outcome still pending the January 27, 2027 meeting.
